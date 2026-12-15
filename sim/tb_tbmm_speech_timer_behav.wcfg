@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_tbmm_speech_timer_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_tbmm_speech_timer" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0 ns"></ZoomStartTime>
+      <ZoomEndTime time="16000 ns"></ZoomEndTime>
+      <Cursor1Time time="0 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="210"></NameColumnWidth>
+      <ValueColumnWidth column_width="100"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="5" />
+   <wvobject fp_name="group_clk_rst" type="group">
+      <obj_property name="label">Clock &amp; Reset</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/tb_tbmm_speech_timer/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group_controls" type="group">
+      <obj_property name="label">Chair &amp; Podium Controls</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/tb_tbmm_speech_timer/start" type="logic">
+         <obj_property name="ElementShortName">start</obj_property>
+         <obj_property name="ObjectShortName">start</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/pause" type="logic">
+         <obj_property name="ElementShortName">pause</obj_property>
+         <obj_property name="ObjectShortName">pause</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/stop" type="logic">
+         <obj_property name="ElementShortName">stop</obj_property>
+         <obj_property name="ObjectShortName">stop</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/ext_time" type="logic">
+         <obj_property name="ElementShortName">ext_time</obj_property>
+         <obj_property name="ObjectShortName">ext_time</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group_bcd" type="group">
+      <obj_property name="label">BCD Display (MM:SS)</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/tb_tbmm_speech_timer/mmss_bcd" type="array">
+         <obj_property name="ElementShortName">mmss_bcd[15:0]</obj_property>
+         <obj_property name="ObjectShortName">mmss_bcd[15:0]</obj_property>
+         <obj_property name="Radix">HEXRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/mm_bcd" type="array">
+         <obj_property name="ElementShortName">mm_bcd[7:0]</obj_property>
+         <obj_property name="ObjectShortName">mm_bcd[7:0]</obj_property>
+         <obj_property name="Radix">HEXRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/ss_bcd" type="array">
+         <obj_property name="ElementShortName">ss_bcd[7:0]</obj_property>
+         <obj_property name="ObjectShortName">ss_bcd[7:0]</obj_property>
+         <obj_property name="Radix">HEXRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/bcd_min_tens" type="array">
+         <obj_property name="ElementShortName">bcd_min_tens[3:0]</obj_property>
+         <obj_property name="ObjectShortName">bcd_min_tens[3:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/bcd_min_ones" type="array">
+         <obj_property name="ElementShortName">bcd_min_ones[3:0]</obj_property>
+         <obj_property name="ObjectShortName">bcd_min_ones[3:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/bcd_sec_tens" type="array">
+         <obj_property name="ElementShortName">bcd_sec_tens[3:0]</obj_property>
+         <obj_property name="ObjectShortName">bcd_sec_tens[3:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/bcd_sec_ones" type="array">
+         <obj_property name="ElementShortName">bcd_sec_ones[3:0]</obj_property>
+         <obj_property name="ObjectShortName">bcd_sec_ones[3:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group_outputs" type="group">
+      <obj_property name="label">Audio &amp; Status LEDs</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/tb_tbmm_speech_timer/mic_on" type="logic">
+         <obj_property name="ElementShortName">mic_on</obj_property>
+         <obj_property name="ObjectShortName">mic_on</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/warn_out" type="logic">
+         <obj_property name="ElementShortName">warn_out</obj_property>
+         <obj_property name="ObjectShortName">warn_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/led_5m" type="logic">
+         <obj_property name="ElementShortName">led_5m</obj_property>
+         <obj_property name="ObjectShortName">led_5m</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/led_30s" type="logic">
+         <obj_property name="ElementShortName">led_30s</obj_property>
+         <obj_property name="ObjectShortName">led_30s</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/led_ext" type="logic">
+         <obj_property name="ElementShortName">led_ext</obj_property>
+         <obj_property name="ObjectShortName">led_ext</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/led_paused" type="logic">
+         <obj_property name="ElementShortName">led_paused</obj_property>
+         <obj_property name="ObjectShortName">led_paused</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group_dut_internal" type="group">
+      <obj_property name="label">DUT Internal FSM &amp; Counters</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/tb_tbmm_speech_timer/uut/state" type="other">
+         <obj_property name="ElementShortName">state</obj_property>
+         <obj_property name="ObjectShortName">state</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/uut/rem_sec" type="other">
+         <obj_property name="ElementShortName">rem_sec</obj_property>
+         <obj_property name="ObjectShortName">rem_sec</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/uut/div_cnt" type="other">
+         <obj_property name="ElementShortName">div_cnt</obj_property>
+         <obj_property name="ObjectShortName">div_cnt</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_tbmm_speech_timer/uut/tick_1hz" type="logic">
+         <obj_property name="ElementShortName">tick_1hz</obj_property>
+         <obj_property name="ObjectShortName">tick_1hz</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>

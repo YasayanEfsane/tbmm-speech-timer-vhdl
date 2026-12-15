@@ -1,0 +1,25 @@
+# Vivado generated project & simulation artifacts (regenerated via sim/create_vivado_project.tcl)
+vivado_proj/
+.Xil/
+*.jou
+*.log
+*.pb
+*.str
+*.wdb
+xsim.dir/
+
+# Temporary CLI simulation work directories
+sim/xsim_work/
+sim/ghdl_work/
+*.cf
+
+# Verilator & GHDL synthesis build intermediates (regenerated via native_exe/build_exe.ps1)
+native_exe/obj_dir/
+native_exe/synth/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Track the prebuilt standalone podium executable
+!tbmm_podium.exe
